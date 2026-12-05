@@ -1,8 +1,12 @@
-Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification  
-Candidate Name:** [Your Full Name]  
-Institution & Roll Identifier:** [College Name | Roll Number]  
-GitHub Repository Link:** [Public GitHub Repository URL]  
-Target Commit Hash:** [Exact 7-to-40 character SHA before Sunday 5:00 PM IST]
+Submission Header: Problem 4 – AI Voice Agent Safety & Invariant Verification  
+
+Candidate Name: Yash Raj
+
+Institution & Roll Identifier: Vit Vellore | 23BCI0032 
+
+GitHub Repository Link: https://github.com/Yash-780/Yubi-voice-safety-auditor
+
+Target Commit Hash: 1b18af22bd6cbc41ec7f2e2e63c00b299274fb07
 
 ## 1. Problem Definition
 Autonomous fintech voice agents at 100,000 calls/day (~2.5M turns/day, ~250–1,000 turns/sec peak) require inline auditing before TTS audio reaches callers. Running an LLM judge per turn adds 400–1,500 ms latency, breaking turn-taking, and incurs prohibitive cost. We need a deterministic-first, sub-5 ms verification framework enforcing mathematical PII redaction, regulatory/coercion guardrails, prompt-injection isolation, and stateful dialogue invariants with tamper-evident logging.
