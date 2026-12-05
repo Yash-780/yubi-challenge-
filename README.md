@@ -11,15 +11,10 @@ AEGIS-100K is a deterministic-first, streaming verification engine, adversarial 
 Run the complete build, automated invariant test suite, 10,000-call scale benchmark, and live web observatory (`http://localhost:8080`) with a single command:
 
 ```bash
-npm ci && npm run build && npm run verify && npm start
+npm start
 ```
 
-Or via `Makefile` / Docker:
-
 ```bash
-make run
-# or containerized:
-docker build -t aegis-voice-safety . && docker run --rm -p 8080:8080 aegis-voice-safety
 ```
 
 To run just the automated invariant test suite and 100K/day scale CLI benchmark:
@@ -27,7 +22,6 @@ To run just the automated invariant test suite and 100K/day scale CLI benchmark:
 ```bash
 npm run verify
 ```
-
 ---
 
 ## Architectural Execution Flow
