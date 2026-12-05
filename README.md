@@ -12,18 +12,12 @@ Start the live web observatory at http://localhost:8080 with a single command:
 ```bash
 npm start
 ```
-
-```bash
-```
-
 To run just the automated invariant test suite and 100K/day scale CLI benchmark:
-```
+```bash
 npm run verify
 ```
-
 To build the production version:
-
-```
+```bash
 npm run build
 ```
 
