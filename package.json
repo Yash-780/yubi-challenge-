@@ -1,0 +1,33 @@
+{
+  "name": "yubi-challenge-voice-safety",
+  "version": "1.0.0",
+  "description": "AEGIS-100K: High-Throughput AI Voice Agent Safety, Streaming Redaction & Formal Invariant Verification Framework",
+  "type": "module",
+  "scripts": {
+    "dev:server": "tsx watch src/server/index.ts",
+    "dev:web": "vite",
+    "build:web": "vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build": "npm run build:web && npm run build:server",
+    "start": "node dist/server/index.js",
+    "cli": "tsx src/cli.ts",
+    "benchmark": "tsx src/cli.ts benchmark --calls 10000",
+    "test": "vitest run",
+    "verify": "npm test && npm run benchmark"
+  },
+  "dependencies": {
+    "lucide-react": "0.475.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.4",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "@vitejs/plugin-react": "4.3.4",
+    "tsx": "4.19.3",
+    "typescript": "5.7.3",
+    "vite": "6.1.0",
+    "vitest": "3.0.6"
+  }
+}
