@@ -8,8 +8,7 @@ AEGIS-100K is a deterministic-first, streaming verification engine, adversarial 
 
 ## One-Command Execution Routine
 
-Run the complete build, automated invariant test suite, 10,000-call scale benchmark, and live web observatory (`http://localhost:8080`) with a single command:
-
+Start the live web observatory at http://localhost:8080 with a single command:
 ```bash
 npm start
 ```
@@ -18,11 +17,15 @@ npm start
 ```
 
 To run just the automated invariant test suite and 100K/day scale CLI benchmark:
-
-```bash
+```
 npm run verify
 ```
----
+
+To build the production version:
+
+```
+npm run build
+```
 
 ## Architectural Execution Flow
 
